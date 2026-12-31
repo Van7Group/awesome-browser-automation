@@ -1,0 +1,177 @@
+{
+ "source": "https://github.com/Van7Group/van7-storage/tree/ac6904b2ef749510c66e6dfbe74155de0eca8d95",
+ "categories": {
+  "ai_api": "API & MCP",
+  "ai_cli": "CLI Tools",
+  "ai_skills": "Skills",
+  "auto_browser": "Browser",
+  "dev_edit": "Editors",
+  "dev_tools": "Developer Tools",
+  "devices_android": "Android"
+ },
+ "items": [
+  {
+   "cat": "ai_cli",
+   "desc": "CLI tool from Microsoft for controlling a browser (Playwright) from the terminal: open a page, click, fill in a form, take a screenshot, run a test. Built for AI agents",
+   "id": 281,
+   "name": "Playwright CLI",
+   "url": "https://github.com/microsoft/playwright-cli",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "browser automation platform built for AI agents. You record your actions in the browser (clicks, text input, navigation), and it turns them into ready-made commands that the agent can call directly",
+   "id": 357,
+   "name": "BrowserWing",
+   "url": "https://github.com/browserwing/browserwing",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "headless browser written from scratch in Zig specifically for AI agents and automation, not a fork of Chrome/WebKit",
+   "id": 364,
+   "name": "Lightpanda",
+   "url": "https://github.com/lightpanda-io/browser",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "This is a tool that gives AI hands to control a browser: it opens sites, clicks, fills in forms and extracts data on its own, just from a text command.",
+   "id": 368,
+   "name": "Browser Use",
+   "url": "https://github.com/browser-use/browser-use",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "A visual builder of browser automations: you assemble a workflow from blocks and then trigger it via API. Playwright under the hood, no code.",
+   "id": 463,
+   "name": "Figranium",
+   "url": "https://github.com/figranium/figranium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "A ready standalone container: Chrome + Selenium Grid + VNC/noVNC. For autotests, scraping and browser automation.",
+   "id": "it_17897407730303",
+   "name": "Selenium Chrome",
+   "url": "https://hub.docker.com/r/selenium/standalone-chrome",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "devices_android",
+   "desc": "Mobile and web UI/E2E testing framework: YAML test flows for Android, iOS and web, single-binary CLI, no drivers or SDK, Maestro Studio, MCP server for coding agents; Apache-2.0.",
+   "id": "it_17927081138355",
+   "name": "Maestro",
+   "url": "https://github.com/mobile-dev-inc/Maestro",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "AI-vision E2E testing: natural-language steps and assertions for web, Android and desktop UIs, YAML cases and Agent APIs, Playwright/Puppeteer support; npm @midscene/web; MIT.",
+   "id": "it_17927081138356",
+   "name": "Midscene",
+   "url": "https://github.com/web-infra-dev/midscene",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "MCP server letting coding agents control and inspect live Chrome: performance traces, network requests, screenshots, console logs, Puppeteer automation; npx chrome-devtools-mcp; Apache-2.0.",
+   "id": "it_17927082176863",
+   "name": "Chrome DevTools MCP",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Microsoft official MCP server for browser automation via Playwright: click, type, screenshot using accessibility tree; free, no key; very active (~37k stars).",
+   "id": "it_1793207870015009",
+   "name": "Playwright MCP",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "Browser automation standard: WebDriver API bindings in many languages, grid for parallel runs; free, Apache-2.0.",
+   "id": "it_1793399126323038",
+   "name": "Selenium",
+   "url": "https://www.selenium.dev/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "JavaScript end-to-end testing framework running in the browser: time travel, screenshots; free tier plus paid.",
+   "id": "it_1793399126323041",
+   "name": "Cypress",
+   "url": "https://www.cypress.io/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "Microsoft cross-browser end-to-end testing and automation library: traces, codegen, parallel workers; free, Apache-2.0.",
+   "id": "it_1793399126323045",
+   "name": "Playwright (testing)",
+   "url": "https://playwright.dev/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "SDK to extract data and interact with websites using natural language actions on top of Playwright, with caching and self-healing selectors.",
+   "id": "it_179518553498438",
+   "name": "Stagehand",
+   "url": "https://github.com/browserbase/stagehand",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "JavaScript API to control Chrome and Firefox: automation, scraping, screenshots and PDF generation over the DevTools protocol.",
+   "id": "it_179518553498439",
+   "name": "Puppeteer",
+   "url": "https://github.com/puppeteer/puppeteer",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Agent Skills by Addy Osmani for web quality audits: Lighthouse and Core Web Vitals, performance traces, WCAG accessibility, SEO and best practices for any stack.",
+   "id": "it_1797013806202000",
+   "name": "Web Quality Skills",
+   "url": "https://github.com/addyosmani/web-quality-skills",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it_179737736107302005",
+   "name": "Lighthouse",
+   "desc": "Chrome extension: open-source Lighthouse audits web pages for performance, quality and correctness and generates an actionable improvement report.",
+   "url": "https://chromewebstore.google.com/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_179737736107302018",
+   "name": "SelectorsHub",
+   "desc": "Chrome extension: auto-generates and verifies Playwright locators, XPath and CSS selectors for web elements, including iframes and Shadow DOM, for test automation.",
+   "url": "https://selectorshub.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_179737736107316011",
+   "name": "axe DevTools - Web Accessibility Testing",
+   "desc": "Chrome extension for developers, testers and designers: automated accessibility checks powered by axe-core run in the browser to find and fix WCAG issues page by page.",
+   "url": "https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_179737736107326078",
+   "name": "Automa",
+   "desc": "No-code browser automation extension: scrape pages, fill forms, schedule workflows, runs locally in your browser.",
+   "url": "https://www.goautoma.com/",
+   "cat": "auto_browser"
+  }
+ ]
+}
